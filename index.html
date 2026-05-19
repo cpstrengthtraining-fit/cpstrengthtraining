@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CP Strength Training | Personal Trainer in Concord, NC | Chase Pletcher</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="CP Strength Training offers 1-on-1 personal training and online coaching with Chase Pletcher, based in Concord, NC and serving the greater Charlotte area. Chase's goal is to help clients reach their goals in a fun, sustainable, lifelong way." />
+  <meta name="keywords" content="personal trainer Concord NC, personal trainer Charlotte NC, online fitness coach Charlotte, strength training Concord NC, CP Strength Training, Chase Pletcher trainer, athletic performance training Charlotte, online personal trainer North Carolina, fitness coach Concord, weightlifting coach Charlotte" />
+  <meta name="author" content="Chase Pletcher" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.cpstrengthtraining.com" />
+
+  <!-- Open Graph (controls how your site looks when shared on social media) -->
+  <meta property="og:title" content="CP Strength Training | Personal Trainer in Concord, NC" />
+  <meta property="og:description" content="1-on-1 personal training and online coaching with Chase Pletcher. Serving Concord, NC and the greater Charlotte area. Fun, sustainable, lifelong fitness." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.cpstrengthtraining.com" />
+
+  <!-- Local Business Schema (helps Google understand you're a local business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "CP Strength Training",
+    "description": "CP Strength Training offers 1-on-1 personal training and online coaching with Chase Pletcher, based in Concord, NC and serving the greater Charlotte area.",
+    "url": "https://www.cpstrengthtraining.com",
+    "telephone": "(704) 918-6910",
+    "email": "cpstrengthtraining@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Concord",
+      "addressRegion": "NC",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Concord, NC", "Charlotte, NC", "Greater Charlotte Area"],
+    "sameAs": ["https://www.instagram.com/_cpstrength"],
+    "priceRange": "$$",
+    "founder": {
+      "@type": "Person",
+      "name": "Chase Pletcher"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons-react/dist/index.umd.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont/tabler-icons.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cp-red: #E8232A;
+      --cp-red-hover: #ff2f37;
+      --cp-blue: #4A9FD4;
+      --cp-dark: #111111;
+      --cp-dark-2: #1a1a1a;
+      --bg: #f5f5f3;
+      --bg-2: #eeede9;
+      --bg-3: #e6e5e0;
+      --text: #1a1a1a;
+      --text-2: #555;
+      --text-3: #888;
+      --border: rgba(0,0,0,0.1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(245, 245, 243, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+    }
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .nav-logo .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--cp-red);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-2);
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--cp-red); }
+
+    /* HERO */
+    .hero {
+      background: var(--cp-dark);
+      color: #fff;
+      padding: 6rem 2rem 5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: var(--cp-red);
+      opacity: 0.06;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -120px; left: -80px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: var(--cp-blue);
+      opacity: 0.07;
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      color: var(--cp-blue);
+      font-weight: 500;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+      color: #fff;
+    }
+    .hero h1 span { color: var(--cp-red); }
+    .hero-sub {
+      font-size: 1rem;
+      color: #aaa;
+      max-width: 460px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.7;
+    }
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cp-red);
+      color: #fff;
+      padding: 15px 32px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .hero-cta:hover { background: var(--cp-red-hover); transform: translateY(-1px); }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      margin-top: 3rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .stat-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--cp-blue);
+      letter-spacing: 0.02em;
+    }
+    .stat-label { font-size: 12px; color: #777; margin-top: 3px; letter-spacing: 0.05em; }
+
+    /* SECTIONS */
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      color: var(--text-3);
+      text-transform: uppercase;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      margin-bottom: 2rem;
+    }
+    .divider {
+      max-width: 1100px;
+      margin: 0 auto;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ABOUT */
+    .about-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .about-bio {
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.8;
+    }
+    .about-bio p { margin-bottom: 1.1rem; }
+    .about-bio p:last-child { margin-bottom: 0; }
+    .interests {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 1.5rem;
+    }
+    .interest-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-2);
+      padding: 5px 14px;
+    }
+    .interest-tag i { font-size: 14px; color: var(--cp-red); }
+    .about-creds { display: flex; flex-direction: column; gap: 12px; }
+    .cred-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .cred-item i { font-size: 22px; color: var(--cp-blue); flex-shrink: 0; }
+    .cred-text { font-size: 14px; color: var(--text); font-weight: 500; }
+    .cred-sub { font-size: 12px; color: var(--text-3); margin-top: 2px; }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .service-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .service-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .service-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: var(--cp-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .service-icon i { font-size: 22px; color: var(--cp-blue); }
+    .service-name { font-size: 15px; font-weight: 500; color: var(--text); margin-bottom: 6px; }
+    .service-desc { font-size: 13px; color: var(--text-2); line-height: 1.6; }
+
+    /* TESTIMONIALS */
+    .reviews-source {
+      font-size: 12px;
+      color: var(--text-3);
+      margin-bottom: 1.5rem;
+      letter-spacing: 0.03em;
+    }
+    .reviews-source span { color: var(--cp-blue); font-weight: 500; }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .review-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .review-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .reviewer { display: flex; align-items: center; gap: 10px; }
+    .avatar {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: var(--cp-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--cp-blue);
+      flex-shrink: 0;
+    }
+    .reviewer-name { font-size: 14px; font-weight: 500; color: var(--text); }
+    .reviewer-date { font-size: 11px; color: var(--text-3); }
+    .stars { color: var(--cp-red); font-size: 13px; }
+    .quote { font-size: 13px; color: var(--text-2); line-height: 1.7; }
+
+    /* CONTACT */
+    .contact-wrap {
+      background: var(--cp-dark);
+      border-radius: 20px;
+      padding: 3rem;
+      color: #fff;
+    }
+    .contact-wrap h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.5rem;
+    }
+    .contact-wrap > p { font-size: 14px; color: #aaa; margin-bottom: 2rem; line-height: 1.7; }
+    .contact-methods {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 2rem;
+    }
+    .contact-method {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .contact-method.featured {
+      background: rgba(232,35,42,0.12);
+      border: 2px solid var(--cp-red);
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .contact-method.featured > i { font-size: 26px; color: var(--cp-red); flex-shrink: 0; }
+    .contact-method.featured .contact-method-body { flex: 1; }
+    .contact-method > i { font-size: 20px; color: var(--cp-blue); margin-bottom: 8px; display: block; }
+    .contact-method-label { font-size: 11px; color: #888; margin-bottom: 3px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .contact-method-val { font-size: 14px; color: #fff; font-weight: 500; }
+    .fastest-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--cp-red);
+      color: #fff;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 10px;
+      margin-left: 8px;
+      vertical-align: middle;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .featured-note { font-size: 12px; color: #aaa; margin-top: 4px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(74,159,212,0.12);
+      color: var(--cp-blue);
+      border: 1px solid rgba(74,159,212,0.3);
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 12px;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--cp-dark);
+      color: #555;
+      text-align: center;
+      padding: 2rem;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+    }
+    footer span { color: var(--cp-blue); }
+
+    /* RESPONSIVE */
+    @media (max-width: 700px) {
+      .about-block { grid-template-columns: 1fr; }
+      .contact-methods { grid-template-columns: 1fr; }
+      .contact-method.featured { grid-column: 1; }
+      .hero-stats { gap: 1.5rem; }
+      .nav-links { gap: 1rem; }
+    }
+    @media (max-width: 480px) {
+      .nav-links a { font-size: 11px; }
+      .hero h1 { font-size: 2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-logo" onclick="scrollToSection('hero')">
+        <div class="dot"></div>
+        CP Strength Training
+      </div>
+      <ul class="nav-links">
+        <li><a onclick="scrollToSection('about')" id="nav-about">About</a></li>
+        <li><a onclick="scrollToSection('services')" id="nav-services">Services</a></li>
+        <li><a onclick="scrollToSection('testimonials')" id="nav-testimonials">Testimonials</a></li>
+        <li><a onclick="scrollToSection('contact')" id="nav-contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">Concord, NC · Serving the Greater Charlotte Area</div>
+        <h1>Build strength.<br>Elevate <span>performance.</span></h1>
+        <p class="hero-sub">Customized training programs for athletes, lifters, and anyone ready to level up their fitness — with Chase Pletcher at CP Strength Training.</p>
+        <button class="hero-cta" onclick="scrollToSection('contact')">
+          <i class="ti ti-message-circle"></i> Get in touch
+        </button>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">100+</div>
+            <div class="stat-label">Clients served</div>
+          </div>
+          <div>
+            <div class="stat-num">4+ yrs</div>
+            <div class="stat-label">On Thumbtack</div>
+          </div>
+          <div>
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Average rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section">
+      <div class="section-label">Who I am</div>
+      <div class="section-title">About Chase</div>
+      <div class="about-block">
+        <div>
+          <div class="about-bio">
+            <p>My name is Chase and I've been running my own business since graduating from NC State University in 2020! Fitness is a massive part of my life, I'm a competitive strongman athlete, play tennis recreationally, hike often, and love getting out and playing with my dog.</p>
+            <p>Doesn't matter if it's the weight room, the field, or the court, I love being able to have fun with fitness and being as strong, athletic, and healthy as I can be while enjoying myself. I try to bring those same principles to all the clients I work with and show people that the "fitness grind" doesn't have to be miserable.</p>
+            <p>I'm a Certified Personal Trainer and Nutritionist, offer 1-on-1 In-Person Coaching, as well as Online Coaching/Programming.</p>
+          </div>
+          <div class="interests">
+            <div class="interest-tag"><i class="ti ti-barbell"></i> Competitive strongman</div>
+            <div class="interest-tag"><i class="ti ti-tennis"></i> Tennis</div>
+            <div class="interest-tag"><i class="ti ti-mountain"></i> Hiking</div>
+          </div>
+        </div>
+        <div class="about-creds">
+          <div class="cred-item">
+            <i class="ti ti-certificate"></i>
+            <div>
+              <div class="cred-text">Certified Personal Trainer</div>
+              <div class="cred-sub">Accredited personal training certification</div>
+            </div>
+          </div>
+          <div class="cred-item">
+            <i class="ti ti-salad"></i>
+            <div>
+              <div class="cred-text">Certified Nutritionist</div>
+              <div class="cred-sub">Nutrition planning alongside training</div>
+            </div>
+          </div>
+          <div class="cred-item">
+            <i class="ti ti-users"></i>
+            <div>
+              <div class="cred-text">1-on-1 In-Person Coaching</div>
+              <div class="cred-sub">Concord, NC · Greater Charlotte Area</div>
+            </div>
+          </div>
+          <div class="cred-item">
+            <i class="ti ti-device-laptop"></i>
+            <div>
+              <div class="cred-text">Online Coaching & Programming</div>
+              <div class="cred-sub">Train anywhere, on your schedule</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section">
+      <div class="section-label">What I offer</div>
+      <div class="section-title">Training Services</div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="ti ti-barbell"></i></div>
+          <div class="service-name">Strength Training</div>
+          <div class="service-desc">Progressive overload programs built around your goals to become strong and capable.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="ti ti-run"></i></div>
+          <div class="service-name">Athletic Performance</div>
+          <div class="service-desc">Speed, power, and conditioning for sports...and life.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="ti ti-heart-rate-monitor"></i></div>
+          <div class="service-name">General Wellness</div>
+          <div class="service-desc">Sustainable fitness habits, consistency, and long-term health.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="ti ti-device-laptop"></i></div>
+          <div class="service-name">Online Coaching</div>
+          <div class="service-desc">Fully remote programs with check-ins, video reviews, and app tracking.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section">
+      <div class="section-label">Client results</div>
+      <div class="section-title">Testimonials</div>
+      <p class="reviews-source">All reviews verified on <span>Thumbtack</span></p>
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">JL</div><div><div class="reviewer-name">Josh L.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Feb 2022</div>
+          </div>
+          <div class="quote">Chase genuinely cares about his clients and their goals. He's flexible with scheduling and takes real pride in building personalized plans that keep you progressing consistently.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">RS</div><div><div class="reviewer-name">Rishi S.</div><div class="stars">★★★★☆</div></div></div>
+            <div class="reviewer-date">Feb 2021</div>
+          </div>
+          <div class="quote">Chase took my training goals and built a long-term exercise and nutrition plan around them. His eye for form is sharp — he caught and corrected issues I didn't even know I had. Three months in, the difference is real and visible.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">MR</div><div><div class="reviewer-name">Mike R.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Jul 2022</div>
+          </div>
+          <div class="quote">Worked with Chase for just over 4 months — started at 1-2 days a week and worked up to 3-4. He always accommodated my schedule without complaint. Still using his programming today.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">TA</div><div><div class="reviewer-name">Tonja A.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Jul 2021</div>
+          </div>
+          <div class="quote">I always look forward to my sessions with Chase. He has a true gift for helping people improve — I leave the gym feeling like a completely different person, and I learn something new every single time.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">ES</div><div><div class="reviewer-name">Eric S.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">May 2021</div>
+          </div>
+          <div class="quote">Knowledgeable, results-driven, and genuinely great to work with. Hired on Thumbtack and would recommend without hesitation.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">XV</div><div><div class="reviewer-name">Xavier V.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Sep 2022</div>
+          </div>
+          <div class="quote">Chase has been amazing to work with — great workout plans and hands-on personal training. Highly recommend him to anyone looking for a trainer who actually delivers.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">JW</div><div><div class="reviewer-name">Jeff W.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Feb 2022</div>
+          </div>
+          <div class="quote">Chase is professional, attentive, and an excellent teacher. He understood my goals, designed smart programming, and even accounted for my height in every exercise. Not a yeller — he motivates through knowledge.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">AB</div><div><div class="reviewer-name">Ashley B.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Sep 2021</div>
+          </div>
+          <div class="quote">Training with Chase since early 2021 — I've lost weight, gained strength, and built real confidence. He designs the program around you and watches your form on every single rep.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">AH</div><div><div class="reviewer-name">Aniya H.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Aug 2025</div>
+          </div>
+          <div class="quote">Chase is thorough and intentional — he meets you where you are and makes sure your plan actually fits your goals. As someone new to working out, I never felt out of my depth.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">DW</div><div><div class="reviewer-name">Denee W.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Apr 2022</div>
+          </div>
+          <div class="quote">I came to Chase with serious knee pain from weightlifting. Not only did he fix my form, he helped eliminate the pain entirely. He truly goes above and beyond for his clients.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">DW</div><div><div class="reviewer-name">Donald W.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Dec 2024</div>
+          </div>
+          <div class="quote">Chase's knowledge and passion for fitness are genuinely inspiring. Every session is tailored to where I'm at — I always leave feeling challenged and motivated to come back.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">KM</div><div><div class="reviewer-name">Keith M.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Jan 2024</div>
+          </div>
+          <div class="quote">Started as a complete beginner and CP built a regiment that matched my level exactly. I've learned so much about form and proper training, and the progress has been steady and real.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">HG</div><div><div class="reviewer-name">Halley G.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Jan 2024</div>
+          </div>
+          <div class="quote">Even coming from a conditioning background, Chase helped me hit new PRs on squats, deadlifts, and upper body in just a few months. His attention to form and mind-body connection is exceptional.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">WS</div><div><div class="reviewer-name">Whitney S.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Jan 2024</div>
+          </div>
+          <div class="quote">Over two years with Chase and my strength has improved significantly. He has the perfect balance — understanding and flexible, but always pushing you to be better.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer"><div class="avatar">SA</div><div><div class="reviewer-name">Srinath A.</div><div class="stars">★★★★★</div></div></div>
+            <div class="reviewer-date">Jul 2023</div>
+          </div>
+          <div class="quote">Chase programmed my workouts around a knee injury and surgery without missing a beat. A full year in and I've lost significant weight while steadily improving my strength and stamina.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section">
+      <div class="contact-wrap">
+        <div class="badge"><i class="ti ti-circle-check"></i> Now accepting new clients</div>
+        <h3>Ready to start?</h3>
+        <p>Reach out through any of the methods below — Chase responds to all of them. For the quickest reply, a call or text is your best bet.</p>
+        <div class="contact-methods">
+          <div class="contact-method featured">
+            <i class="ti ti-phone"></i>
+            <div class="contact-method-body">
+              <div class="contact-method-label">Phone / text <span class="fastest-badge"><i class="ti ti-bolt"></i> Fastest response</span></div>
+              <div class="contact-method-val">(704) 918-6910</div>
+              <div class="featured-note">Call or text anytime — this is the quickest way to reach Chase.</div>
+            </div>
+          </div>
+          <div class="contact-method">
+            <i class="ti ti-mail"></i>
+            <div class="contact-method-label">Email</div>
+            <div class="contact-method-val">cpstrengthtraining@gmail.com</div>
+          </div>
+          <div class="contact-method">
+            <i class="ti ti-brand-instagram"></i>
+            <div class="contact-method-label">Instagram</div>
+            <div class="contact-method-val">@_cpstrength</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 <span>CP Strength Training</span> · Chase Pletcher · Concord, NC</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+      const map = { about: 'nav-about', services: 'nav-services', testimonials: 'nav-testimonials', contact: 'nav-contact' };
+      if (map[id] && document.getElementById(map[id])) document.getElementById(map[id]).classList.add('active');
+    }
+
+    // Highlight nav on scroll
+    const sections = ['about', 'services', 'testimonials', 'contact'];
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+          const navEl = document.getElementById('nav-' + entry.target.id);
+          if (navEl) navEl.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
